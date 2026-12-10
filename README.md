@@ -1,131 +1,65 @@
-
-<!-- ========== ANIMATED HEADER ========== -->
-
+<!-- =========================================================================
+     ANIMATED HERO BANNER (Capsule Render — Dark Navy / Cyan / Purple Gradient)
+     ========================================================================= -->
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=SAI%20RAM%20CHAMAKURI&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20MACHINE%20LEARNING%20%7C%20LLMs&descAlignY=58&descSize=16" />
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Building+Intelligent+Applications;Exploring+Large+Language+Models;Machine+Learning+%7C+Deep+Learning" alt="Typing SVG" />
-</a>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B19,45:0F294A,80:06B6D4,100:7C3AED&height=230&section=header&text=Sai%20Ram%20Chamakuri&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20MACHINE%20LEARNING%20%7C%20LARGE%20LANGUAGE%20MODELS&descSize=16&descAlignY=60&descColor=38BDF8&animation=fadeIn" width="100%" alt="Sai Ram Chamakuri Header Banner" />
 </div>
 
----
+<!-- =========================================================================
+     DYNAMIC ROLE & FOCUS TYPING SVG
+     ========================================================================= -->
+<div align="center">
+  <a href="https://github.com/sairamchamakuri">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=45&lines=Artificial+Intelligence+%26+Data+Science;Aspiring+AI+Engineer;Machine+Learning+%26+Deep+Learning;Large+Language+Models;Building+Intelligent+Applications;Exploring+and+Fine-Tuning+LLMs" alt="Typing SVG" />
+  </a>
+</div>
 
-<!-- ========== ABOUT ME ========== -->
+<!-- =========================================================================
+     CONNECT & PROFILE TELEMETRY BAR
+     ========================================================================= -->
+<div align="center">
+  <a href="https://linkedin.com/in/sairamchamakuri" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/sairamchamakuri" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=sairamchamakuri&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views" />
+</div>
 
-## 👨‍💻 About Me
+<br />
+
+<!-- =========================================================================
+     DEVELOPER IDENTITY & ARCHITECTURE PROFILE (PYTHON-STYLE SPECIFICATION)
+     ========================================================================= -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:06B6D4,100:0F172A&height=2&section=header" width="100%" />
+
+### `01 // SYSTEM_IDENTITY`
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
 
 ```python
-class AIEngineer:
+class AIEngineerProfile:
     def __init__(self):
         self.name = "Sai Ram Chamakuri"
-        self.education = "B.Tech - AI & Data Science"
-        self.role = "Aspiring AI Engineer"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Deep Learning",
-            "Large Language Models",
-            "AI Application Development"
+        self.username = "sairamchamakuri"
+        self.location = "Bhimavaram, Andhra Pradesh, India"
+        self.degree = "B.Tech — Artificial Intelligence & Data Science (2023–2027)"
+        self.institution = "DNR College of Engineering and Technology"
+        self.primary_language = "Python"
+
+    def core_domains(self) -> list[str]:
+        return [
+            "Large Language Models (LLMs) & LoRA Fine-Tuning",
+            "Machine Learning & Deep Learning Systems",
+            "End-to-End AI Application Engineering",
+            "Applied Predictive Modeling & Digital Twins",
         ]
 
-    def current_focus(self):
-        return "Building practical AI-powered applications"
-
-me = AIEngineer()
-```
-
-- 🔭 Building AI-powered applications and intelligent systems.
-- 🧠 Exploring LLMs, model fine-tuning and prompt engineering.
-- 🌱 Strengthening my Machine Learning and Deep Learning expertise.
-- 🎯 Interested in developing practical AI engineering solutions.
-
----
-
-<!-- ========== TECH STACK ========== -->
-
-## ⚙️ Tech Stack & Technologies
-
-### Programming Languages
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,c,js,html,css" />
-</p>
-
-### AI / Machine Learning
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-</p>
-
-### Frameworks & Development Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nodejs,vite,git,github,mongodb,vscode" />
-</p>
-
-### Data Science & Libraries
-
-<p align="left">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge" />
-</p>
-
----
-
-<!-- ========== FEATURED PROJECTS ========== -->
-
-## 🚀 Featured Projects
-
-### 1. Prompt Generator
-AI-powered prompt generation using Python, PyTorch, Transformers, Qwen and LoRA fine-tuning.
-
-### 2. Project Sakthi
-Flood prediction platform combining Machine Learning, historical rainfall data and Digital Twin technology.
-
----
-
-<!-- ========== GITHUB STATISTICS ========== -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sairamchamakuri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairamchamakuri&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="60%" src="https://streak-stats.demolab.com?user=sairamchamakuri&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<!-- ========== CONNECT ========== -->
-
-## 🌐 Connect With Me
-
-<p align="center">
-<a href="https://linkedin.com/in/sairamchamakuri">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/sairamchamakuri">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
-
-<div align="center">
-
-### 💡 Building. Learning. Innovating.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" />
-
-</div>
+    def current_mission(self) -> str:
+        return (
+            "Experimenting with open-weight models, engineering practical "
+            "AI applications, and bridging ML research with usable software."
+        )
