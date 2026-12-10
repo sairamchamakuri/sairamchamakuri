@@ -1,122 +1,138 @@
-# Sai Ram Chamakuri
 
-\<!-- Animated Header -->
+<!-- ================= HERO SECTION ================= -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Sai%20Ram%20Chamakuri&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Building%20Intelligent%20Solutions%20with%20AI&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Sai%20Ram%20Chamakuri\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=Building%20Intelligent%20Solutions%20with%20AI\&descAlignY=58\&descSize=16)" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:081A2F,50:123B5D,100:087E8B&text=Sai%20Ram%20Chamakuri&fontSize=43&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Python&descAlignY=60&descSize=15" />
 
-\<!-- Typing Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Aspiring+AI+Engineer;Machine+Learning+Developer;Python+Developer;Exploring+Generative+AI+%26+LLMs;Building+Intelligent+Applications" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Aspiring+AI+Engineer;Machine+Learning+Developer;Python+Developer;Exploring+LLMs+%26+Generative+AI;Building+Practical+AI+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=2800\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&width=750\&height=55\&lines=Aspiring+AI+Engineer;Machine+Learning+Developer;Python+Developer;Exploring+LLMs+%26+Generative+AI;Building+Practical+AI+Applications)" alt="Typing SVG" />
-\</a>
+<br/>
 
-\<br/>
+<a href="https://github.com/sairamchamakuri">
+<img src="https://img.shields.io/badge/GitHub-sairamchamakuri-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/sairamchamakuri">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
 
-\<a href="[https://github.com/sairamchamakuri](https://github.com/sairamchamakuri)">
-\<img src="[https://komarev.com/ghpvc/?username=sairamchamakuri&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=sairamchamakuri\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" />
-\</a>
-
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ================= ABOUT ME ================= -->
 
-I'm **Sai Ram Chamakuri**, an Artificial Intelligence and Data Science undergraduate passionate about building practical AI-powered applications and exploring intelligent technologies.
+## About Me
 
-I enjoy working with Python, machine learning, large language models, and modern AI development tools. My focus is on understanding how AI models work, developing useful applications, and transforming ideas into working solutions.
+<img align="right" width="170" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science (2023–2027)
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI.
-- 🧠 Exploring LLM fine-tuning, Transformers and Prompt Engineering.
-- 🛠️ Building AI-powered applications and machine learning projects.
-- 🌱 Continuously learning and improving my software development skills.
+I'm **Sai Ram Chamakuri**, an Artificial Intelligence and Data Science undergraduate interested in developing practical AI solutions.
 
-**My goal:** To develop intelligent, practical, and impactful AI solutions.
+My interests include machine learning, large language models, Generative AI, and building intelligent applications using Python.
+
+- 🎓 B.Tech in Artificial Intelligence & Data Science.
+- 🤖 Exploring AI, Machine Learning and Generative AI.
+- 🧠 Working with LLMs, Transformers and LoRA fine-tuning.
+- 💻 Building AI-powered applications.
+- 🚀 Interested in solving real-world problems through technology.
+
+<br clear="right"/>
 
 ---
 
-## ⚙️ Technical Skills
+<!-- ================= TECH STACK ================= -->
+
+## Technical Skills
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,c,js,html,css\&theme=dark)" />
-\</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=python,c,js,html,css&theme=dark" />
+</div>
 
 ### AI / Machine Learning / Data Science
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn\&theme=dark)" />
-\</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+</div>
 
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/LoRA-Fine--Tuning-8A2BE2?style=for-the-badge](https://img.shields.io/badge/LoRA-Fine--Tuning-8A2BE2?style=for-the-badge)" />
+<div align="left">
 
-### Databases & Development Tools
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LoRA-Fine--Tuning-8A2BE2?style=for-the-badge" />
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,firebase,git,github,vscode,aws&theme=dark](https://skillicons.dev/icons?i=mongodb,firebase,git,github,vscode,aws\&theme=dark)" />
-\</p>
+</div>
 
----
+### Tools & Technologies
 
-## 🚀 Featured Projects
-
-### 1. PromptGenerator — AI-Powered Prompt Generation
-
-\<a href="[https://github.com/sairamchamakuri/PromptGenerator](https://github.com/sairamchamakuri/PromptGenerator)">
-\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-An AI-powered application that transforms simple user ideas and instructions into detailed, structured, and effective prompts.
-
-**Key Highlights**
-
-- Fine-tuned the Qwen2.5-1.5B-Instruct language model using LoRA.
-- Worked on generating and preparing prompt-based training datasets.
-- Developed an application for generating structured prompts from user input.
-- Integrated authentication and generation history.
-- Focused on improving prompt relevance, clarity, and output quality.
-
-**Technology Stack**
-
-`Python` `PyTorch` `Transformers` `Qwen2.5` `LoRA` `FastAPI` `Firebase` `SQLite`
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,mongodb,firebase,vscode,aws&theme=dark" />
+</div>
 
 ---
 
-### 2. Project Sakthi — Flood Prediction Using Digital Twin Technology
+<!-- ================= PROJECTS ================= -->
 
-\<kbd>Machine Learning Project\</kbd> \<kbd>Certified Project\</kbd>
+## Featured Projects
 
-An AI-based flood prediction system designed to analyze historical and environmental data to forecast flood risks.
+### 01. PromptGenerator
+**AI-Powered Prompt Generation**
 
-**Key Highlights**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,100:123B5D" />
 
+An AI-powered application that transforms simple user ideas into detailed, structured and effective prompts using a fine-tuned language model.
+
+**Highlights**
+- Fine-tuned Qwen2.5-1.5B-Instruct using LoRA.
+- Worked on prompt-based dataset preparation and model training.
+- Developed an application for intelligent prompt generation.
+- Integrated Firebase authentication and generation history.
+- Focused on improving prompt clarity, relevance and quality.
+
+**Tech Stack**
+
+`Python` `PyTorch` `Qwen2.5` `Transformers` `LoRA` `Firebase`
+
+<div align="left">
+<a href="https://github.com/sairamchamakuri/PromptGenerator">
+<img src="https://img.shields.io/badge/Explore%20Project-00A6C8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</div>
+
+<br/>
+
+### 02. Project Sakthi
+**Flood Prediction Using Digital Twin Technology**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,100:123B5D" />
+
+An AI-based flood prediction project that uses historical and environmental data to analyze and forecast potential flood risks.
+
+**Highlights**
 - Performed data preprocessing and exploratory data analysis.
-- Used machine learning models to analyze and predict flood risks.
-- Applied Digital Twin simulation concepts to represent real-world flood scenarios.
-- Explored the application of AI in environmental risk prediction.
+- Applied machine learning models for flood-risk prediction.
+- Used Digital Twin simulation concepts to represent real-world flood scenarios.
+- Explored AI applications in environmental risk analysis.
 
-**Technology Stack**
+**Tech Stack**
 
 `Python` `NumPy` `Pandas` `Scikit-learn` `Machine Learning` `Digital Twin`
 
 ---
 
-## 🎓 Education & Internship
+<!-- ================= EDUCATION ================= -->
 
-**B.Tech — Artificial Intelligence and Data Science**
+## Education & Internship
+
+**B.Tech – Artificial Intelligence and Data Science**
 
 DNR College of Engineering and Technology, Bhimavaram
 
-2023 – 2027
+2023 – 2027 | CGPA: 7.1
 
 **APSCHE Short Term Internship**
 
@@ -124,46 +140,44 @@ Domain: Artificial Intelligence with Machine Learning
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ================= GITHUB ANALYTICS ================= -->
 
-\<div align="center">
+## GitHub Analytics
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=sairamchamakuri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sairamchamakuri\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&rank_icon=github)" />
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sairamchamakuri&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sairamchamakuri\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sairamchamakuri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-\<br/>\<br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairamchamakuri&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<img src="[https://streak-stats.demolab.com?user=sairamchamakuri&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sairamchamakuri\&theme=tokyonight\&hide_border=true)" />
+<br/><br/>
 
-\</div>
+<img width="70%" src="https://streak-stats.demolab.com?user=sairamchamakuri&theme=tokyonight&hide_border=true" />
 
----
-
-## 🏆 GitHub Achievements
-
-\<div align="center">
-
-\<img src="[https://github-profile-trophy.vercel.app/?username=sairamchamakuri&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6](https://github-profile-trophy.vercel.app/?username=sairamchamakuri\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=1\&column=6)" width="100%" />
-
-\</div>
+</div>
 
 ---
 
-## 🤝 Let's Connect
+<!-- ================= CONNECT ================= -->
 
-I'm interested in connecting with developers, AI enthusiasts, and professionals working on innovative technologies.
+## Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/sairamchamakuri](https://github.com/sairamchamakuri)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/sairamchamakuri">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://www.linkedin.com/in/sairamchamakuri](https://www.linkedin.com/in/sairamchamakuri)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<a href="https://www.linkedin.com/in/sairamchamakuri">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-### 💡 "Building today. Innovating tomorrow."
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=500&height=35&lines=Learn.+Build.+Innovate.;Turning+Ideas+Into+Intelligent+Solutions." />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2C5364,50:203A43,100:0F2027\&height=120\&section=footer)" width="100%" />
+<br/>
 
-\</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:087E8B,50:123B5D,100:081A2F" />
+
+</div>
