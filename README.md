@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Cosmic Starfield & Neural Network Hero Banner -->
-<img src="./assets/neural-banner.svg" width="100%" alt="Sai Ram Chamakuri — AI & Data Science" />
+<img src="./neural-banner.svg" width="100%" alt="Sai Ram Chamakuri — AI & Data Science" />
 
 <br />
 
@@ -10,29 +10,32 @@
   <a href="mailto:sairamchamakuri04@gmail.com">
     <img src="https://img.shields.io/badge/Email-sairamchamakuri04%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
+  <a href="https://www.linkedin.com/in/sairamchamakuri">
+    <img src="https://img.shields.io/badge/LinkedIn-sairamchamakuri-0f172a?style=for-the-badge&logo=linkedin&logoColor=0a66c2" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/sairamchamakuri">
     <img src="https://img.shields.io/badge/GitHub-sairamchamakuri-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
   </a>
 </p>
 
 <!-- Animated Cosmic KPI / Milestones Strip -->
-<img src="./assets/stats-strip.svg" width="100%" alt="Key Milestones: 10,000+ Examples Fine-Tuned, 3 AI Projects Built, GCP Trained, B.Tech AI & DS 2027" />
+<img src="./stats-strip.svg" width="100%" alt="Key Milestones: 10,000+ Examples Fine-Tuned, 3 AI Projects Built, GCP Trained, B.Tech AI & DS 2027" />
 
 </div>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="" />
+<img src="./neural-divider.svg" width="100%" alt="" />
 
 ## 🧭 My Motto & Approach
 
 <div align="center">
-  <img src="./assets/approach-flow.svg" width="100%" alt="Observe Real-World Problems -> Explore New Paths -> Optimize Approach -> Build Practical Solutions" />
+  <img src="./approach-flow.svg" width="100%" alt="Observe Real-World Problems -> Explore New Paths -> Optimize Approach -> Build Practical Solutions" />
 </div>
 
 <p align="center">
   <sub>I focus on real-world problems and explore multiple approaches to find the optimal path — then turn that path into working AI, Data Science, and software solutions.</sub>
 </p>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="" />
+<img src="./neural-divider.svg" width="100%" alt="" />
 
 ## 🛠️ Technologies I Work With
 
@@ -49,13 +52,13 @@
 
 </div>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="" />
+<img src="./neural-divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects — Problem → Solution Architecture
 
 <!-- Project 1: Razorpay PayAssure AI -->
 <a href="https://github.com/sairamchamakuri/Razorpay-Buildathon">
-  <img src="./assets/project-payassure.svg" width="100%" alt="Razorpay PayAssure AI Architecture Diagram" />
+  <img src="./project-payassure.svg" width="100%" alt="Razorpay PayAssure AI Architecture Diagram" />
 </a>
 
 - **Why it matters:** When UPI/bank switches temporarily go down at physical counters, merchants either lose genuine customers or blindly take on bad debt.
@@ -66,7 +69,7 @@
 
 <!-- Project 2: PromptGenerator -->
 <a href="https://github.com/sairamchamakuri/PromptGenerator">
-  <img src="./assets/project-promptgen.svg" width="100%" alt="PromptGenerator Architecture Diagram" />
+  <img src="./project-promptgen.svg" width="100%" alt="PromptGenerator Architecture Diagram" />
 </a>
 
 - **Why it matters:** Short user instructions (`"Explain OOP in Python"`) lack role framing, constraints, structure, and placeholders — leading to inconsistent AI answers.
@@ -77,14 +80,14 @@
 
 <!-- Project 3: Project Sakthi -->
 <a href="https://github.com/sairamchamakuri/Sakthi">
-  <img src="./assets/project-sakthi.svg" width="100%" alt="Project Sakthi Digital Twin Flood Prediction Architecture" />
+  <img src="./project-sakthi.svg" width="100%" alt="Project Sakthi Digital Twin Flood Prediction Architecture" />
 </a>
 
 - **Why it matters:** Flood prediction needs proactive scenario modeling rather than reacting after critical thresholds are breached.
 - **How it works:** Preprocesses historical district-wise Indian rainfall datasets using **Pandas & NumPy**, trains **Scikit-learn** flood-risk models, and pairs them with **Digital Twin simulations** in a **React + TypeScript + Tailwind** dashboard to explore real-world scenarios.
 - 🔗 **Repository:** [github.com/sairamchamakuri/Sakthi](https://github.com/sairamchamakuri/Sakthi)
 
-<img src="./assets/neural-divider.svg" width="100%" alt="" />
+<img src="./neural-divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Profile & Stats
 
@@ -120,4 +123,4 @@
 
 </div>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="" />
+<img src="./neural-divider.svg" width="100%" alt="" />
