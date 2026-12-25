@@ -28,11 +28,11 @@
 ## 🧭 My Motto & Approach
 
 <div align="center">
-  <img src="./approach-flow.svg" width="100%" alt="Observe Real-World Problems -> Explore New Paths -> Optimize Approach -> Build Practical Solutions" />
+  <img src="./approach-flow.svg" width="100%" alt="Problem & Customer Needs -> Explore -> Optimize AI Tools & Paths -> Build Practical Solutions" />
 </div>
 
 <p align="center">
-  <sub>I focus on real-world problems and explore multiple approaches to find the optimal path — then turn that path into working AI, Data Science, and software solutions.</sub>
+  <sub>I start with the problem or customer needs, explore diverse possibilities, optimize AI tools and paths, and build practical solutions tailored to those needs.</sub>
 </p>
 
 <img src="./neural-divider.svg" width="100%" alt="" />
