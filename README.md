@@ -1,5 +1,8 @@
-<div align="center">
+<img width="300" height="53" alt="approach-flow" src="https://github.com/user-attachments/assets/ba05ee58-8913-473f-ba8f-72e6bed194d2" />
 
+
+<div align="center">
+<img width="300" height="98" alt="neural-banner" src="https://github.com/user-attachments/assets/0e3736f5-1d22-4cef-b31c-2f595da0ed75" />
 <!-- Animated Cosmic Starfield & Neural Network Hero Banner -->
 <img src="./assets/neural-banner.svg" width="100%" alt="Sai Ram Chamakuri — AI & Data Science" />
 
@@ -7,7 +10,11 @@
 
 <!-- Contact Info Right Below Banner -->
 <p align="center">
-  <a href="mailto:sairamchamakuri04@gmail.com">
+  <a href="mailto:sairamchamakuri04@gmail.com"><img width="300" height="7" alt="neural-divider" src="https://github.com/user-attachments/assets/835606a2-5547-4f5f-b284-3e99f825a612" /><img width="300" height="34" alt="stats-strip" src="https://github.com/user-attachments/assets/94a09e44-0467-415b-a468-9ce214262ceb" />
+<img width="300" height="67" alt="project-sakthi" src="https://github.com/user-attachments/assets/cf8af0d3-0ea0-49b1-85a8-84294bf9fa47" />
+<img width="300" height="67" alt="project-promptgen" src="https://github.com/user-attachments/assets/3f91b8e8-c455-4047-8537-d8f137e0b3e5" />
+<img width="300" height="67" alt="project-payassure" src="https://github.com/user-attachments/assets/ffdd821a-5bd3-4a8e-af9b-77a969882785" />
+
     <img src="https://img.shields.io/badge/Email-sairamchamakuri04%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
   <a href="https://github.com/sairamchamakuri">
