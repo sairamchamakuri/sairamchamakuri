@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="100%" role="img" aria-label="Project Sakthi — Flood Prediction Digital Twin">
+  <defs>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050918"/>
+      <stop offset="50%" stop-color="#0a122c"/>
+      <stop offset="100%" stop-color="#070d20"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b1"/>
+      <feFlood flood-color="#38bdf8" flood-opacity="0.48" result="c1"/>
+      <feComposite in="c1" in2="b1" operator="in" result="g1"/>
+      <feGaussianBlur stdDeviation="14" in="SourceAlpha" result="b2"/>
+      <feFlood flood-color="#818cf8" flood-opacity="0.32" result="c2"/>
+      <feComposite in="c2" in2="b2" operator="in" result="g2"/>
+      <feMerge><feMergeNode in="g2"/><feMergeNode in="g1"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <linearGradient id="pAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <radialGradient id="pNeb" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050918" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pClip"><rect x="1" y="1" width="1198" height="266" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#pClip)">
+    <rect width="1200" height="268" fill="url(#cardBg)"/>
+    <rect width="1200" height="268" fill="url(#pNeb)"/>
+    <circle cx="1051" cy="145" r="1.13" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="2.5s" begin="1.97s" repeatCount="indefinite"/></circle><circle cx="950" cy="159" r="1.32" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="5.42s" begin="2.56s" repeatCount="indefinite"/></circle><circle cx="483" cy="89" r="0.8" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="3.49s" begin="1.09s" repeatCount="indefinite"/></circle><circle cx="954" cy="56" r="1.17" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="5.21s" begin="1.88s" repeatCount="indefinite"/></circle><circle cx="568" cy="27" r="1.37" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="2.78s" begin="2.06s" repeatCount="indefinite"/></circle><circle cx="702" cy="244" r="1.15" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="5.05s" begin="1.46s" repeatCount="indefinite"/></circle><circle cx="61" cy="145" r="1.05" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="5.47s" begin="2.64s" repeatCount="indefinite"/></circle><circle cx="376" cy="67" r="1.28" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="3.39s" begin="2.43s" repeatCount="indefinite"/></circle><circle cx="903" cy="186" r="1.32" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="3.08s" begin="2.03s" repeatCount="indefinite"/></circle><circle cx="807" cy="196" r="1.1" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="3.48s" begin="2.99s" repeatCount="indefinite"/></circle><circle cx="500" cy="151" r="0.89" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="2.55s" begin="2.99s" repeatCount="indefinite"/></circle><circle cx="583" cy="40" r="0.7" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="3.85s" begin="0.48s" repeatCount="indefinite"/></circle><circle cx="1123" cy="72" r="0.69" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="3.51s" begin="2.53s" repeatCount="indefinite"/></circle><circle cx="234" cy="44" r="1.13" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="4.41s" begin="2.96s" repeatCount="indefinite"/></circle><circle cx="415" cy="99" r="1.33" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="4.24s" begin="2.72s" repeatCount="indefinite"/></circle><circle cx="431" cy="36" r="1.19" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="5.42s" begin="1.56s" repeatCount="indefinite"/></circle><circle cx="379" cy="19" r="0.67" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="4.51s" begin="1.88s" repeatCount="indefinite"/></circle><circle cx="186" cy="195" r="1.08" fill="#e0f2fe" opacity="0.22"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="4.33s" begin="0.81s" repeatCount="indefinite"/></circle>
+    <rect x="0" y="0" width="1200" height="3.5" fill="url(#pAccent)"/>
+
+    <!-- Header Row -->
+    <text x="36" y="42" fill="#f8fafc" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.3">Project Sakthi — Flood Prediction Digital Twin</text>
+    <rect x="1009" y="22" width="155" height="26" rx="13" fill="#14b8a6" fill-opacity="0.14" stroke="#14b8a6" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="1086.5" y="39" text-anchor="middle" fill="#5eead4" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">DIGITAL TWIN + ML</text>
+    <text x="36" y="64" fill="#94a3b8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">AI-based flood risk forecasting combining historical Indian rainfall measurements with Digital Twin simulations</text>
+
+    <!-- Problem Bar -->
+    <text x="36" y="83" fill="#14b8a6" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">CORE PROBLEM:</text>
+    <text x="132" y="83" fill="#cbd5e1" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Environmental flood events require proactive scenario simulation rather than reacting after water levels rise.</text>
+
+    <!-- Animated Pipeline Flow -->
+
+  <g>
+    <line x1="276" y1="150" x2="332" y2="150" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.3s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="324,145 332,150 324,155" fill="#60a5fa"/>
+    <circle cx="276" cy="150" r="3.2" fill="#ffffff" filter="url(#glow)">
+      <animate attributeName="cx" values="276;332" dur="2s" begin="0.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="572" y1="150" x2="628" y2="150" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.3s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="620,145 628,150 620,155" fill="#818cf8"/>
+    <circle cx="572" cy="150" r="3.2" fill="#ffffff" filter="url(#glow)">
+      <animate attributeName="cx" values="572;628" dur="2s" begin="0.50s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.50s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="868" y1="150" x2="924" y2="150" stroke="#818cf8" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.3s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="916,145 924,150 916,155" fill="#2dd4bf"/>
+    <circle cx="868" cy="150" r="3.2" fill="#ffffff" filter="url(#glow)">
+      <animate attributeName="cx" values="868;924" dur="2s" begin="1.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="1.00s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g transform="translate(36, 96)">
+    <rect width="240" height="108" rx="14" fill="#09132b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.34;0.9;0.34" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="14" y="14" width="48" height="20" rx="10" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="37.8" y="27.5" text-anchor="middle" fill="#38bdf8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">DATA</text>
+    <text x="14" y="56" fill="#f8fafc" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">Rainfall Datasets</text>
+    <text x="14" y="76" fill="#cbd5e1" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.2">District-wise daily records</text>
+    <text x="14" y="93" fill="#94a3b8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.2">Historical environmental CSVs</text>
+  </g>
+  <g transform="translate(332, 96)">
+    <rect width="240" height="108" rx="14" fill="#09132b" stroke="#60a5fa" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.34;0.9;0.34" dur="3.8s" begin="0.55s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="14" y="14" width="48" height="20" rx="10" fill="#60a5fa" fill-opacity="0.16" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="37.8" y="27.5" text-anchor="middle" fill="#60a5fa" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">PREP</text>
+    <text x="14" y="56" fill="#f8fafc" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">Data Engineering</text>
+    <text x="14" y="76" fill="#cbd5e1" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.2">Cleaning &amp; EDA pipelines</text>
+    <text x="14" y="93" fill="#94a3b8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.2">Pandas  +  NumPy transforms</text>
+  </g>
+  <g transform="translate(628, 96)">
+    <rect width="240" height="108" rx="14" fill="#09132b" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.34;0.9;0.34" dur="3.8s" begin="1.10s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="14" y="14" width="55" height="20" rx="10" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="41.5" y="27.5" text-anchor="middle" fill="#818cf8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">MODEL</text>
+    <text x="14" y="56" fill="#f8fafc" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">Risk Forecasting</text>
+    <text x="14" y="76" fill="#cbd5e1" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.2">Trained ML risk classifiers</text>
+    <text x="14" y="93" fill="#94a3b8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.2">Scikit-learn evaluation</text>
+  </g>
+  <g transform="translate(924, 96)">
+    <rect width="240" height="108" rx="14" fill="#09132b" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.34;0.9;0.34" dur="3.8s" begin="1.65s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="14" y="14" width="48" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="37.8" y="27.5" text-anchor="middle" fill="#2dd4bf" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">TWIN</text>
+    <text x="14" y="56" fill="#f8fafc" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">Scenario Simulator</text>
+    <text x="14" y="76" fill="#cbd5e1" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.2">Interactive Digital Twin UI</text>
+    <text x="14" y="93" fill="#94a3b8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.2">React + TypeScript + Tailwind</text>
+  </g>
+
+    <!-- Bottom Architecture Ribbon -->
+    <rect x="36" y="220" width="1128" height="30" rx="8" fill="#060d20" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="54" cy="235" r="3.5" fill="#14b8a6" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="68" y="239" fill="#94a3b8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.8" letter-spacing="0.3">STACK:  Python  |  Pandas  |  NumPy  |  Scikit-learn  |  Vite + React + TypeScript  |  Tailwind CSS  |  SQLite</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="266" rx="18" fill="none" stroke="url(#borderGlow)" stroke-width="1.2"/>
+</svg>

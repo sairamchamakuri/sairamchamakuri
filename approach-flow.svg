@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" role="img" aria-label="My Motto and Problem-Solving Approach">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050918"/>
+      <stop offset="50%" stop-color="#0a122c"/>
+      <stop offset="100%" stop-color="#070d20"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b1"/>
+      <feFlood flood-color="#38bdf8" flood-opacity="0.48" result="c1"/>
+      <feComposite in="c1" in2="b1" operator="in" result="g1"/>
+      <feGaussianBlur stdDeviation="14" in="SourceAlpha" result="b2"/>
+      <feFlood flood-color="#818cf8" flood-opacity="0.32" result="c2"/>
+      <feComposite in="c2" in2="b2" operator="in" result="g2"/>
+      <feMerge><feMergeNode in="g2"/><feMergeNode in="g1"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <linearGradient id="mLine" gradientUnits="userSpaceOnUse" x1="120" y1="48" x2="1080" y2="48">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="208" rx="20" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2"/>
+  <text x="600" y="34" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-style="italic" font-weight="500">
+    &#8220;I examine real-world problems, explore multiple paths, and build the optimal approach into a real solution.&#8221;
+  </text>
+  <line x1="120" y1="48" x2="1080" y2="48" stroke="url(#mLine)" stroke-width="1"/>
+
+  <g>
+    <line x1="276" y1="125" x2="332" y2="125" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="324,120 332,125 324,130" fill="#818cf8"/>
+    <circle cx="276" cy="125" r="3.4" fill="#ffffff" filter="url(#glow)">
+      <animate attributeName="cx" values="276;332" dur="2.1s" begin="0.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.1s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="572" y1="125" x2="628" y2="125" stroke="#818cf8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="620,120 628,125 620,130" fill="#c084fc"/>
+    <circle cx="572" cy="125" r="3.4" fill="#ffffff" filter="url(#glow)">
+      <animate attributeName="cx" values="572;628" dur="2.1s" begin="0.55s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.1s" begin="0.55s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="868" y1="125" x2="924" y2="125" stroke="#c084fc" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="916,120 924,125 916,130" fill="#34d399"/>
+    <circle cx="868" cy="125" r="3.4" fill="#ffffff" filter="url(#glow)">
+      <animate attributeName="cx" values="868;924" dur="2.1s" begin="1.10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.1s" begin="1.10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g transform="translate(36, 68)">
+    <rect width="240" height="114" rx="16" fill="#071026" stroke="#38bdf8" stroke-opacity="0.52" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.32;0.92;0.32" dur="4s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="28" cy="28" r="14" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="28" y="32.5" text-anchor="middle" fill="#38bdf8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">01</text>
+    <text x="52" y="32.5" fill="#38bdf8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.8">OBSERVE</text>
+    <text x="20" y="68" fill="#f1f5f9" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">Real-World Problems</text>
+    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Dissect the actual need &amp; constraints</text>
+  </g>
+  <g transform="translate(332, 68)">
+    <rect width="240" height="114" rx="16" fill="#071026" stroke="#818cf8" stroke-opacity="0.52" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.32;0.92;0.32" dur="4s" begin="0.65s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="28" cy="28" r="14" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="28" y="32.5" text-anchor="middle" fill="#818cf8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">02</text>
+    <text x="52" y="32.5" fill="#818cf8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.8">EXPLORE</text>
+    <text x="20" y="68" fill="#f1f5f9" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">New &amp; Diverse Paths</text>
+    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Research multiple creative angles</text>
+  </g>
+  <g transform="translate(628, 68)">
+    <rect width="240" height="114" rx="16" fill="#071026" stroke="#c084fc" stroke-opacity="0.52" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.32;0.92;0.32" dur="4s" begin="1.30s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="28" cy="28" r="14" fill="#c084fc" fill-opacity="0.16" stroke="#c084fc" stroke-width="1.2"/>
+    <text x="28" y="32.5" text-anchor="middle" fill="#c084fc" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">03</text>
+    <text x="52" y="32.5" fill="#c084fc" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.8">OPTIMIZE</text>
+    <text x="20" y="68" fill="#f1f5f9" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">Optimal Approach</text>
+    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Compare trade-offs &amp; pick the best fit</text>
+  </g>
+  <g transform="translate(924, 68)">
+    <rect width="240" height="114" rx="16" fill="#071026" stroke="#34d399" stroke-opacity="0.52" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.32;0.92;0.32" dur="4s" begin="1.95s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="28" cy="28" r="14" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-width="1.2"/>
+    <text x="28" y="32.5" text-anchor="middle" fill="#34d399" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">04</text>
+    <text x="52" y="32.5" fill="#34d399" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.8">BUILD</text>
+    <text x="20" y="68" fill="#f1f5f9" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700">Practical Solutions</text>
+    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="11.5">Ship reliable, working AI systems</text>
+  </g>
+</svg>

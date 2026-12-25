@@ -1,32 +1,3 @@
-
-
-<img width="300" height="53" alt="approach-flow" src="https://github.com/user-attachments/assets/20426901-5885-46ef-9567-736a0d35f665" />
-<img width="300" height="98" alt="neural-banner" src="https://github.com/user-attachments/assets/637e7694-14a3-4cd4-b108-3ab623f1b50e" /><img width="300" height="34" alt="stats-strip" src="https://github.com/user-attachments/assets/ae6efebe-030f-48fd-9fb0-945c5daf4670" />
-<img width="300" height="67" alt="project-sakthi" src="https://github.com/user-attachments/assets/d188690b-6ca1-425b-862b-2a5c97440659" />
-<img width="300" height="67" alt="project-promptgen" src="https://github.com/user-attachments/assets/75952896-0c4c-47d2-895c-48cfc90f472a" />
-<img width="300" height="67" alt="project-payassure" src="https://github.com/user-attachments/assets/55780726-b7e4-40d5-9699-8f6b2f417761" />
-<img width="300" height="7" alt="neural-divider" src="https://github.com/user-attachments/assets/9d642d23-c74d-45cc-bccd-3583e11857df" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <div align="center">
 
 <!-- Animated Cosmic Starfield & Neural Network Hero Banner -->
