@@ -1,3 +1,5 @@
+<img width="300" height="8" alt="image" src="https://github.com/user-attachments/assets/bb921af8-d7f6-49f7-b932-d56336cf0f96" />
+<img width="300" height="95" alt="image" src="https://github.com/user-attachments/assets/71edd1e5-eb7d-4ba3-a3a4-db540d479561" />
 <div align="center">
 
 <!-- Animated Neural Network & Starfield Hero Banner -->
